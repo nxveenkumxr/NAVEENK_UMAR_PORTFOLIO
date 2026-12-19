@@ -1,41 +1,32 @@
-# Naveen Kumar S — Developer Portfolio
+# Task 1 — Personal Developer Portfolio (Naveen Kumar S)
 
-Personal portfolio website for **Naveen Kumar S**, Junior Full Stack Developer specializing in Python, Django, MySQL, HTML5, CSS3, JavaScript, and Bootstrap.
+Updated version of the existing repository [`Naveenkumar_portfolio`](https://github.com/nxveenkumxr/Naveenkumar_portfolio), redesigned as **Task 1** of the Auspify Full Stack Development Internship.
 
-## Project Structure
+## What Was Updated
 
-```text
-auspify-task1-portfolio/
-├── index.html                          # Semantic HTML5 multi-section portfolio
-├── css/
-│   ├── styles.css                      # Minimal light-first CSS3 design system (source)
-│   └── styles.min.css                  # Minified CSS3 bundle used by index.html
-├── js/
-│   ├── main.js                         # Vanilla JS navigation, filters, modals & validation (source)
-│   └── main.min.js                     # Minified JS bundle used by index.html
-├── assets/
-│   └── Naveen-Kumar-Resume.pdf         # Downloadable resume PDF
-└── README.md                           # Project documentation
+- **Profile & Contact:** Added Pudukkottai / Taramani, Chennai location, B.E. CSE (Honours) 2026 (CGPA 8.16), preserved real email, phone, GitHub, LinkedIn, and `assets/Naveen-Kumar-Resume.pdf`.
+- **Skills Clarity:** Organized into Frontend, Backend, Database (`MySQL` practical, `MongoDB` basic), Tools (`Git`, `GitHub`, `VS Code`, `Linux`), and Additional Knowledge (`Computer Networking`, `Cloud Computing`, `AWS Fundamentals`).
+- **Featured CivicConnect Showcase:** Updated to the real repository (`https://github.com/nxveenkumxr/Government_Grievance`), added direct v2.0.0 APK download link, verified Web + Kotlin Android architecture from the actual repo README, and real CivicConnect emblem.
+- **Auspify Internship Section:** Displays **Tasks 2, 3, 4, and 5** as completed (Task 6 intentionally excluded; Task 1 is this portfolio itself) with real screenshots copied from the local project folders and honest unavailable repo link labels.
+- **UI & Theme:** Premium dark navy hero with light/dark theme toggle (`localStorage`), profile avatar area, responsive Bootstrap 5 layout, reveal animations, and interactive modals.
+
+## Run Locally
+
+Open `index.html` directly in a browser or serve locally:
+
+```powershell
+cd d:\AUSPIFY_FULL_STACK_INTERNSHIP\TASK_1_PERSONAL_PORTFOLIO\2_SOURCE_CODE
+python -m http.server 8005
 ```
 
-## Features
+Then visit `http://127.0.0.1:8005/`.
 
-- Sticky responsive Bootstrap 5 navigation bar with active-section highlighting
-- Hero section with headline, subheading, primary CTAs, and developer summary card
-- About Me, filterable Technical Skills, Featured Projects, and interactive Project Details
-- Internship Experience (VDart Academy), Education Timeline, Certifications & Training, and Professional Strengths
-- Working PDF Resume Download and in-page Resume Preview modal
-- Direct Contact links, clipboard copy action, and validated `mailto:` contact form
+## Screenshots (`../1_SCREENSHOTS/`)
 
-## Running Locally
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
-
-## Updating Assets
-
-- **Resume PDF:** Replace `assets/Naveen-Kumar-Resume.pdf` with your latest exported PDF keeping the same filename.
-- **Project Screenshots:** Add verified project screenshots under `assets/` and link them in `index.html` if desired.
+- [x] `01_hero_light.png`
+- [x] `02_hero_dark.png`
+- [x] `03_skills_and_civicconnect.png`
+- [x] `04_auspify_projects.png`
+- [x] `05_experience_education_contact.png`
+- [x] `06_civicconnect_modal.png`
+- [x] `07_mobile_responsive.png`
