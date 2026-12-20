@@ -101,7 +101,7 @@ body.nk-modal-open {
   height: 36px;
   border-radius: 10px;
   background: linear-gradient(135deg, var(--nk-blue) 0%, var(--nk-navy-2) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   color: #fff;
   font-weight: 800;
   font-size: 0.9rem;
@@ -109,6 +109,15 @@ body.nk-modal-open {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  overflow: hidden;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
 }
 
 .site-header .nav-link {
@@ -186,11 +195,16 @@ body.nk-modal-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 3.1rem;
-  font-weight: 800;
-  color: #ffffff;
-  letter-spacing: -0.04em;
+  overflow: hidden;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-avatar-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
 }
 
 .hero-meta-grid {
@@ -284,6 +298,25 @@ body.nk-modal-open {
   overflow: hidden;
   border: 1px solid rgba(147, 197, 253, 0.25);
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+}
+
+.service-spotlight {
+  background: linear-gradient(135deg, #0f172a 0%, #115e59 100%);
+  border-color: rgba(94, 234, 212, 0.28);
+}
+
+.service-icon-wrap {
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  background: rgba(20, 184, 166, 0.18);
+  border: 1px solid rgba(94, 234, 212, 0.4);
+  color: #5eead4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.9rem;
+  flex-shrink: 0;
 }
 
 .civic-arch-box {

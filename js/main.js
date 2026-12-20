@@ -20,11 +20,37 @@ const PROJECT_DETAILS = {
       "Django REST Framework", "Django Channels", "MySQL", "Kotlin (Android)", "Material 3", "Retrofit", "Room"
     ],
     architecture:
-      "Shared Django backend + REST API v1 + Daphne ASGI WebSockets connected to MySQL, serving both the responsive Bootstrap 5 web portal and the native Kotlin Android app (JWT authentication). Note: Distributed as a downloadable v2.0.0 debug APK release on GitHub — not a Play Store listing and no public live web host is claimed.",
+      "Shared Django backend + REST API v1 + Daphne ASGI WebSockets connected to MySQL, serving both the responsive Bootstrap 5 web portal (deployed live on Render) and the native Kotlin Android app (JWT authentication). Note: Android app is distributed as a downloadable v2.0.0 debug APK release on GitHub (not a Play Store listing).",
     image: "assets/screenshots/civicconnect_logo.webp",
     isLogo: true,
     github: "https://github.com/nxveenkumxr/Government_Grievance",
+    live: "https://civicconnect-portal.onrender.com/",
     apk: "https://github.com/nxveenkumxr/Government_Grievance/releases/download/v2.0.0/CivicConnect-app-debug.apk"
+  },
+  localservice: {
+    code: "FEATURED INDEPENDENT PROJECT",
+    title: "24X7 Local Home Service — Local Service Booking System",
+    subtitle: "Full-Stack Service Marketplace (Customer, Provider & Admin Portals)",
+    description:
+      "A full-stack Django + MySQL 8 home service booking platform inspired by real-world service marketplaces, enabling customers to discover nearby verified professionals, book conflict-free slots, track 12-state service lifecycles, and download PDF invoices.",
+    features: [
+      "Three role-based portals (Customer, Service Provider, Admin) protected by server-side RBAC decorators.",
+      "Location-aware discovery with Tamil Nadu district/town/village/area/pincode hierarchy and Haversine radius filtering (5/10/20/50 km).",
+      "Transaction-safe booking creation (HSYYYYMMDDXXXX), slot conflict prevention, weekly schedules, and holiday overrides.",
+      "12-state booking lifecycle with immutable status history, complaints, support tickets, coupons, and admin audit logs.",
+      "Cash on completion + configurable payment gateway adapter (test mode without live keys), server-side tax/commission calculation, refunds, payouts, and ReportLab PDF invoices.",
+      "Visibility-aware Fetch API polling for live notifications, booking tracking, and customer-provider chat.",
+      "Email/mobile/username login backend, non-public protected KYC media storage, and Pillow/extension/size upload validation."
+    ],
+    stack: [
+      "HTML5", "CSS3", "Vanilla JavaScript (Fetch API)", "Bootstrap 5",
+      "Python", "Django", "MySQL 8 ORM", "ReportLab PDF"
+    ],
+    architecture:
+      "Modular Django MVC/MVT application with 29 normalized ORM models, domain service layer (booking, payment, location, audit, report services), modular views package, transaction.atomic() mutations, and visibility-aware Fetch API polling endpoints. Deployed live on Render.",
+    image: null,
+    github: "https://github.com/nxveenkumxr/Loacl_Service_Booking_System",
+    live: "https://loacl-service-booking-system.onrender.com/"
   },
   task2: {
     code: "AUSPIFY INTERNSHIP · TASK 2 (COMPLETED)",
@@ -310,6 +336,9 @@ document.addEventListener("DOMContentLoaded", function () {
       mStack.innerHTML = data.stack.map((s) => `<span class="tech-pill">${s}</span>`).join("");
 
       let linksHtml = "";
+      if (data.live) {
+        linksHtml += `<a href="${data.live}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${iconSvg("ic-external", "me-1")}Open Live Demo</a> `;
+      }
       if (data.github) {
         linksHtml += `<a href="${data.github}" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">${iconSvg("ic-github", "me-1")}View Source Code</a>`;
       } else {

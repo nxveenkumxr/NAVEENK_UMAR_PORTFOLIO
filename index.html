@@ -49,6 +49,8 @@
     <symbol id="ic-cpu" viewBox="0 0 16 16"><path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0m-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3z"/></symbol>
     <symbol id="ic-db" viewBox="0 0 16 16"><path d="M4.318 2.687C5.234 2.271 6.536 2 8 2s2.766.27 3.682.687C12.644 3.125 13 3.627 13 4c0 .374-.356.875-1.318 1.313C10.766 5.729 9.464 6 8 6s-2.766-.27-3.682-.687C3.356 4.875 3 4.373 3 4c0-.374.356-.875 1.318-1.313M14 4c0-1.007-.875-1.755-1.904-2.223C11.022 1.289 9.573 1 8 1s-3.022.289-4.096.777C2.875 2.245 2 2.993 2 4v9c0 1.007.875 1.755 1.904 2.223C4.978 15.71 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13z"/></symbol>
     <symbol id="ic-git" viewBox="0 0 16 16"><path d="M15.698 7.287 8.712.302a1.03 1.03 0 0 0-1.457 0l-1.45 1.45 1.84 1.84a1.223 1.223 0 0 1 1.55 1.56l1.773 1.774a1.224 1.224 0 0 1 1.267 2.025 1.226 1.226 0 0 1-2.002-1.334L8.58 5.963v4.353a1.226 1.226 0 1 1-1.008-.036V5.887a1.226 1.226 0 0 1-.666-1.608L5.093 2.465l-4.79 4.79a1.03 1.03 0 0 0 0 1.457l6.986 6.986a1.03 1.03 0 0 0 1.457 0l6.953-6.953a1.03 1.03 0 0 0 0-1.457"/></symbol>
+    <symbol id="ic-external" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></symbol>
+    <symbol id="ic-home" viewBox="0 0 16 16"><path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z"/></symbol>
   </svg>
 
   <!-- Navbar -->
@@ -56,7 +58,12 @@
     <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Primary navigation">
       <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
-          <span class="brand-mark">NK</span>
+          <span class="brand-mark">
+            <picture>
+              <source srcset="assets/profile.webp" type="image/webp" />
+              <img src="assets/profile.jpg" alt="Naveen Kumar S" width="36" height="36" decoding="async" />
+            </picture>
+          </span>
           <span>
             <span class="brand-name d-block lh-1 fs-6 fw-bold">Naveen Kumar S</span>
             <small class="text-white-50" style="font-size: 0.7rem;">Full Stack · Python &amp; Django</small>
@@ -69,7 +76,7 @@
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
             <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-            <li class="nav-item"><a class="nav-link" href="#civicconnect">CivicConnect</a></li>
+            <li class="nav-item"><a class="nav-link" href="#civicconnect">Projects</a></li>
             <li class="nav-item"><a class="nav-link" href="#auspify-projects">Auspify Tasks</a></li>
             <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
             <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
@@ -126,10 +133,14 @@
 
           <div class="col-lg-5">
             <div class="hero-avatar-card text-center">
-              <div class="hero-avatar-ring" aria-label="Naveen Kumar S Profile Avatar">NK</div>
+              <div class="hero-avatar-ring">
+                <picture>
+                  <source srcset="assets/profile.webp" type="image/webp" />
+                  <img src="assets/profile.jpg" alt="Naveen Kumar S" width="148" height="148" fetchpriority="high" decoding="async" />
+                </picture>
+              </div>
               <div class="fw-bold fs-5 text-white">Naveen Kumar S</div>
               <div class="small text-info mb-1">Taramani, Chennai · Pudukkottai, TN</div>
-              <div class="small text-white-50">Profile photo slot (replace with headshot anytime)</div>
               <div class="hero-meta-grid">
                 <div class="hero-meta-item">
                   <div class="small text-white-50">Degree</div>
@@ -287,12 +298,12 @@
       </div>
     </section>
 
-    <!-- Featured Project: CivicConnect -->
+    <!-- Featured Independent Projects: CivicConnect & Local Service Booking System -->
     <section class="section-block section-alt" id="civicconnect">
       <div class="container reveal">
         <div class="mb-4">
-          <span class="section-eyebrow">03 / Featured Independent Project</span>
-          <h2 class="section-title mt-2 mb-0">CivicConnect Showcase</h2>
+          <span class="section-eyebrow">03 / Featured Independent Projects</span>
+          <h2 class="section-title mt-2 mb-0">Featured Projects Showcase</h2>
         </div>
 
         <div class="civic-spotlight p-4 p-lg-5">
@@ -323,7 +334,10 @@
               </div>
 
               <div class="d-flex flex-wrap gap-2 mb-3">
-                <a href="https://github.com/nxveenkumxr/Government_Grievance" target="_blank" rel="noopener noreferrer" class="btn btn-light fw-semibold">
+                <a href="https://civicconnect-portal.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-light fw-semibold">
+                  <svg class="ic me-1" aria-hidden="true"><use href="#ic-external"/></svg> LIVE DEMO
+                </a>
+                <a href="https://github.com/nxveenkumxr/Government_Grievance" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light fw-semibold">
                   <svg class="ic me-1" aria-hidden="true"><use href="#ic-github"/></svg> VIEW SOURCE CODE
                 </a>
                 <a href="https://github.com/nxveenkumxr/Government_Grievance/releases/download/v2.0.0/CivicConnect-app-debug.apk" target="_blank" rel="noopener noreferrer" class="btn btn-info text-dark fw-semibold">
@@ -334,7 +348,7 @@
                 </button>
               </div>
               <div class="small text-white-50">
-                <svg class="ic me-1" aria-hidden="true"><use href="#ic-info"/></svg>Downloadable debug APK release on GitHub Releases (not a Play Store app). No public live web host claimed.
+                <svg class="ic me-1" aria-hidden="true"><use href="#ic-info"/></svg>Live web portal hosted on Render (first load may take a few seconds to wake). Downloadable debug APK release on GitHub Releases (not a Play Store app).
               </div>
             </div>
 
@@ -357,7 +371,76 @@
                 </div>
               </div>
               <div class="small text-white-50 text-center">
-                Status: <strong class="text-white">Android APK v2.0.0 Release Available</strong>
+                Status: <strong class="text-white">Live on Render · Android APK v2.0.0 Available</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Project 2: 24X7 Local Home Service -->
+        <div class="civic-spotlight service-spotlight p-4 p-lg-5 mt-4" id="local-service">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="service-icon-wrap" aria-hidden="true">
+                  <svg class="ic"><use href="#ic-home"/></svg>
+                </div>
+                <div>
+                  <span class="badge bg-success-subtle text-success-emphasis fw-semibold mb-1">Live Web Application · Full-Stack Platform</span>
+                  <h3 class="h3 fw-bold text-white mb-0">24X7 Local Home Service</h3>
+                  <div class="small text-white-50">Local Service Booking System — Book Verified Professionals</div>
+                </div>
+              </div>
+
+              <p class="text-light opacity-75 mb-3">
+                A full-stack Django + MySQL 8 home service booking platform inspired by real-world service marketplaces, featuring three role-based portals for customers, service providers, and administrators with location-aware discovery and end-to-end booking management.
+              </p>
+
+              <div class="row g-2 small text-light opacity-90 mb-4">
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>Customer, Provider &amp; Admin portals (RBAC)</div>
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>Location &amp; Haversine radius filter</div>
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>Booking IDs (HSYYYYMMDDXXXX) &amp; slot rules</div>
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>12-state lifecycle &amp; status history</div>
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>Payments, payouts &amp; PDF invoices</div>
+                <div class="col-sm-6"><svg class="ic text-info me-1" aria-hidden="true"><use href="#ic-check-circle"/></svg>Polling tracking, notifications &amp; chat</div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <a href="https://loacl-service-booking-system.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-light fw-semibold">
+                  <svg class="ic me-1" aria-hidden="true"><use href="#ic-external"/></svg> LIVE DEMO
+                </a>
+                <a href="https://github.com/nxveenkumxr/Loacl_Service_Booking_System" target="_blank" rel="noopener noreferrer" class="btn btn-info text-dark fw-semibold">
+                  <svg class="ic me-1" aria-hidden="true"><use href="#ic-github"/></svg> VIEW SOURCE CODE
+                </a>
+                <button type="button" class="btn btn-outline-light" data-project="localservice">
+                  Architecture &amp; Details
+                </button>
+              </div>
+              <div class="small text-white-50">
+                <svg class="ic me-1" aria-hidden="true"><use href="#ic-info"/></svg>Hosted on Render (first load may take a few seconds to wake). Payment gateway runs in test mode when live credentials are unset.
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="civic-arch-box mb-3">
+                <div class="small text-info fw-semibold text-uppercase mb-2">Verified Architecture</div>
+                <div class="d-flex flex-column gap-2 small">
+                  <div class="p-2 rounded bg-dark bg-opacity-50 border border-secondary border-opacity-25">
+                    <strong>Frontend:</strong> HTML5, CSS3, Vanilla JS (Fetch API), Bootstrap 5
+                  </div>
+                  <div class="p-2 rounded bg-dark bg-opacity-50 border border-secondary border-opacity-25">
+                    <strong>Backend:</strong> Python, Django, modular services &amp; views, RBAC
+                  </div>
+                  <div class="p-2 rounded bg-dark bg-opacity-50 border border-secondary border-opacity-25">
+                    <strong>Database:</strong> MySQL 8 ORM (29 models; SQLite local fallback)
+                  </div>
+                  <div class="p-2 rounded bg-dark bg-opacity-50 border border-secondary border-opacity-25">
+                    <strong>Extras:</strong> ReportLab PDF invoices, protected KYC media, CSV &amp; audit logs
+                  </div>
+                </div>
+              </div>
+              <div class="small text-white-50 text-center">
+                Status: <strong class="text-white">Live Deployment Available on Render</strong>
               </div>
             </div>
           </div>
@@ -512,7 +595,7 @@
                   <h3 class="h5 fw-bold mb-1">Full Stack Development Intern</h3>
                   <div class="fw-semibold text-primary">Auspify Technologies</div>
                 </div>
-                <span class="mono-tag">One-month internship program</span>
+                <span class="mono-tag">20/11/2026 – 20/12/2026 · 1 Month</span>
               </div>
               <p class="small text-body-secondary mb-2">Completed four full-stack Django &amp; MySQL tasks during the internship program (current portfolio developed as Task 1):</p>
               <ul class="small text-body-secondary mb-0">
@@ -718,7 +801,7 @@
           </div>
           <p class="text-body-secondary mb-3" id="modalProjectDesc"></p>
           <div id="modalProjectArchWrap" class="alert alert-primary small d-none">
-            <strong>Web &amp; Android Architecture:</strong> <span id="modalProjectArch"></span>
+            <strong>Architecture Overview:</strong> <span id="modalProjectArch"></span>
           </div>
           <h4 class="h6 fw-bold mb-2">Verified Features</h4>
           <ul class="small mb-3" id="modalProjectFeatures"></ul>
